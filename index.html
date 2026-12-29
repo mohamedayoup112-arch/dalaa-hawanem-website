@@ -1,51 +1,89 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="دلع هوانم - عبايات وجلاليب حريمي">
-  <title>دلع هوانم | عبايات وجلاليب حريمي</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6f344d">
+<title>دلع هوانم | متجر العبايات والجلاليب</title>
+<style>
+:root{--wine:#71364f;--rose:#ead6dc;--cream:#fffaf7;--ink:#35252c;--muted:#806f75;--gold:#b58a54}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 14px #3b1d2910}
+.nav{max-width:1100px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:23px;font-weight:bold;color:var(--wine)}.nav a{color:var(--wine);text-decoration:none;font-weight:bold}
+.hero{background:linear-gradient(125deg,#71364f,#a86c7f);color:white;padding:54px 18px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,48px);margin:0 0 10px}.hero p{margin:0 auto 20px;max-width:600px}
+.btn{border:0;border-radius:999px;padding:11px 20px;background:var(--wine);color:white;font-weight:bold;font-size:15px;text-decoration:none;display:inline-block;cursor:pointer}
+.hero .btn{background:#fff;color:var(--wine)}
+.wrap{max-width:1100px;margin:auto;padding:30px 18px}
+.heading{text-align:center;margin-bottom:22px}.heading h2{margin:0;color:var(--wine);font-size:28px}.heading p{color:var(--muted);margin:5px 0}
+.filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.filter{border:1px solid var(--rose);background:#fff;color:var(--wine);border-radius:30px;padding:8px 15px;cursor:pointer}.filter.active{background:var(--wine);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #f0e5e8;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px #4b26300a}
+.photo{height:180px;display:grid;place-items:center;background:linear-gradient(140deg,#f0e1e4,#dfc3cc);color:#71364f;font-size:42px}
+.card:nth-child(2n) .photo{background:linear-gradient(140deg,#eee5d8,#d8c3a8)}
+.card-body{padding:15px}.card h3{margin:0 0 4px;color:var(--wine)}.hint{font-size:13px;color:var(--muted);margin:0 0 12px}
+.card .btn{width:100%}
+.notice{background:#f7edf0;border:1px solid var(--rose);border-radius:14px;padding:13px 16px;color:#674052;text-align:center;margin:18px 0}
+.cart{background:#fff;border:1px solid var(--rose);border-radius:18px;padding:18px;margin-top:28px}
+.cart h2{margin:0 0 12px;color:var(--wine)}.cart-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #f2e9ec;padding:9px 0}
+.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--rose);background:#fff;border-radius:8px;padding:2px 9px;color:var(--wine);font-size:18px}
+.empty{color:var(--muted)}.checkout{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+input,textarea{width:100%;padding:12px;border:1px solid #e5d4da;border-radius:10px;font:inherit;background:#fff}textarea{grid-column:1/-1;min-height:78px}
+.full{grid-column:1/-1}.wa{background:#287b52;width:100%;margin-top:12px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.info div{background:#fff;padding:18px;border-radius:15px;border:1px solid #f0e5e8}
+footer{text-align:center;background:#4e2939;color:#fff;padding:22px;margin-top:30px}
+@media(max-width:560px){.checkout{grid-template-columns:1fr}.checkout textarea,.checkout .full{grid-column:auto}.nav{flex-wrap:wrap}.hero{padding:42px 16px}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#">دلع هوانم<span>أناقتك تبدأ من هنا</span></a>
-    <nav><a href="#products">منتجاتنا</a><a href="#about">عن المحل</a><a href="#contact">تواصل معنا</a></nav>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">أناقة تليق بيكي</p>
-        <h1>اختاري إطلالتك<br><em>بذوقك الخاص</em></h1>
-        <p>تشكيلة عبايات وجلاليب حريمي تجمع بين الراحة والأناقة.</p>
-        <a class="primary-btn" href="#products">اكتشفي منتجاتنا</a>
-      </div>
-      <div class="hero-art" aria-label="تصميم زخرفي للأزياء"><div class="arch"></div><div class="spark">✦</div></div>
-    </section>
-
-    <section class="section" id="products">
-      <p class="eyebrow">اختاري اللي يناسبك</p>
-      <h2>تسوقي حسب القسم</h2>
-      <div class="cards">
-        <article class="category-card abaya"><div class="category-icon">✧</div><h3>عبايات حريمي</h3><p>إطلالات أنيقة لمختلف الأوقات.</p><a href="#contact">اسألي عن المتاح</a></article>
-        <article class="category-card galabeya"><div class="category-icon">❀</div><h3>جلاليب حريمي</h3><p>راحة وأناقة بتفاصيل جميلة.</p><a href="#contact">اسألي عن المتاح</a></article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="about-mark">DH</div>
-      <div><p class="eyebrow">دلع هوانم</p><h2>تفاصيل صغيرة.. وأناقة كبيرة</h2><p>أهلاً بيكي في دلع هوانم. زورينا واسألي عن أحدث الموديلات والمقاسات والألوان المتاحة.</p></div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <p class="eyebrow">يسعدنا تواصلك</p><h2>زورينا أو كلمينا</h2>
-      <div class="contact-grid">
-        <div><span>رقم التليفون</span><strong dir="ltr">01282144685</strong><a class="primary-btn" href="https://wa.me/201282144685">تواصلي على واتساب</a></div>
-        <div><span>العنوان</span><strong>عرب المعمل، شارع محمد النحاس</strong><p>اتصلي بينا للتأكد من مواعيد الزيارة.</p></div>
-      </div>
-    </section>
-  </main>
-  <footer>© <span id="year"></span> دلع هوانم — كل الأناقة ليكي</footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header><div class="nav"><div class="logo">دلع هوانم ✦</div><a href="#products">المنتجات</a><a href="#cart">السلة <span id="cartCount">0</span></a><a href="#contact">تواصل معنا</a></div></header>
+<section class="hero"><h1>أناقتك تبدأ من هنا</h1><p>عبايات وجلاليب حريمي بذوق أنيق. اختاري الموديل اللي يعجبك وابعتي طلبك بسهولة.</p><a class="btn" href="#products">تصفحي المنتجات</a></section>
+<main class="wrap">
+<section id="products"><div class="heading"><h2>تسوقي منتجاتنا</h2><p>اختاري القسم، وبعدها أضيفي المنتج للسلة.</p></div>
+<div class="filters"><button class="filter active" data-cat="all">الكل</button><button class="filter" data-cat="abaya">عبايات</button><button class="filter" data-cat="galabeya">جلاليب</button></div>
+<div class="grid" id="productGrid"></div>
+<div class="notice">المنتجات المعروضة حالياً نماذج تجريبية لحين إضافة صور وموديلات المحل والأسعار الفعلية. السعر والتوافر يتم تأكيدهما عند التواصل.</div>
+</section>
+<section class="cart" id="cart"><h2>سلة المشتريات</h2><div id="cartItems" class="empty">السلة فاضية لسه. اختاري منتج من فوق.</div>
+<div class="checkout"><input id="customerName" placeholder="اسم العميلة" autocomplete="name"><input id="customerPhone" placeholder="رقم الموبايل" inputmode="tel"><textarea id="customerAddress" placeholder="العنوان بالتفصيل"></textarea><textarea id="customerNotes" placeholder="ملاحظات إضافية (اختياري)"></textarea></div>
+<p class="hint">طريقة الدفع: الدفع عند الاستلام. سيتم تأكيد السعر والتوافر وتفاصيل التوصيل عبر واتساب.</p>
+<button class="btn wa" onclick="sendOrder()">إرسال الطلب على واتساب</button>
+</section>
+<section id="contact" style="margin-top:32px"><div class="heading"><h2>يسعدنا تواصلك</h2></div><div class="info"><div><b>رقم التواصل</b><br><a href="tel:01282144685">01282144685</a></div><div><b>العنوان</b><br>عرب المعمل، شارع محمد النحاس</div><div><b>الدفع</b><br>الدفع عند الاستلام</div></div></section>
+</main>
+<footer>دلع هوانم — كل الأناقة ليكي</footer>
+<script>
+const products=[
+{id:1,name:"عباية حريمي – نموذج تجريبي",cat:"abaya",desc:"أضيفي صورة الموديل الحقيقي لاحقاً",symbol:"✧"},
+{id:2,name:"عباية أنيقة – نموذج تجريبي",cat:"abaya",desc:"السعر والتوافر عند التواصل",symbol:"❀"},
+{id:3,name:"جلابية حريمي – نموذج تجريبي",cat:"galabeya",desc:"أضيفي صورة الموديل الحقيقي لاحقاً",symbol:"✿"},
+{id:4,name:"جلابية مميزة – نموذج تجريبي",cat:"galabeya",desc:"السعر والتوافر عند التواصل",symbol:"✦"}
+];
+let cart={};
+function renderProducts(cat="all"){
+ document.getElementById("productGrid").innerHTML=products.filter(p=>cat==="all"||p.cat===cat).map(p=>`<article class="card"><div class="photo">${p.symbol}</div><div class="card-body"><h3>${p.name}</h3><p class="hint">${p.desc}</p><button class="btn" onclick="addToCart(${p.id})">أضيفي للسلة</button></div></article>`).join("");
+}
+function addToCart(id){cart[id]=(cart[id]||0)+1;renderCart()}
+function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];renderCart()}
+function renderCart(){
+ const entries=Object.entries(cart);document.getElementById("cartCount").textContent=entries.reduce((s,[,q])=>s+q,0);
+ const box=document.getElementById("cartItems");
+ if(!entries.length){box.className="empty";box.textContent="السلة فاضية لسه. اختاري منتج من فوق.";return}
+ box.className="";
+ box.innerHTML=entries.map(([id,q])=>{let p=products.find(x=>x.id==id);return `<div class="cart-row"><span>${p.name}</span><span class="qty"><button onclick="changeQty(${id},-1)">−</button>${q}<button onclick="changeQty(${id},1)">+</button></span></div>`}).join("");
+}
+function sendOrder(){
+ const entries=Object.entries(cart);if(!entries.length){alert("ضيفي منتج واحد على الأقل للسلة.");return}
+ const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),address=document.getElementById("customerAddress").value.trim(),notes=document.getElementById("customerNotes").value.trim();
+ if(!name||!phone||!address){alert("من فضلك اكتبي الاسم ورقم الموبايل والعنوان.");return}
+ let lines=entries.map(([id,q])=>{let p=products.find(x=>x.id==id);return `- ${p.name} × ${q}`}).join("\n");
+ let msg=`طلب جديد من موقع دلع هوانم\nالاسم: ${name}\nرقم الموبايل: ${phone}\nالعنوان: ${address}\nالمنتجات:\n${lines}\nطريقة الدفع: الدفع عند الاستلام\nملاحظات: ${notes||"لا يوجد"}\nبرجاء تأكيد السعر والتوافر.`;
+ window.open("https://wa.me/201282144685?text="+encodeURIComponent(msg),"_blank");
+}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProducts(b.dataset.cat)}));
+renderProducts();renderCart();
+</script>
+</body></html>
